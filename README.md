@@ -1,7 +1,6 @@
 # Welches Etikett trifft die Irrfahrt zuerst? – Lernen mit wenigen Etiketten auf Netzen – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-etikett-irrfahrt-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-etikett-irrfahrt-demo.streamlit.app/)**
 
 Demo der Reihe „Irrfahrten auf Netzen“ in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“.
 Die Demo „Trefferzeit“ fragt, wie viele Schritte die Irrfahrt im Mittel bis zu einem Ziel braucht. Diese Demo setzt auf dem Netz zwei Ziele mit verschiedenen
